@@ -6,10 +6,24 @@
 body {
     font-family: 'Poppins', sans-serif;
 }
-.navbar{
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 5px 20px;  
+    height: 90px;  
+    background-color: #c97676;
+}
+
+.logo {
     display: flex;
     align-items: center;
-    padding: 25px;
+}
+.logo img {
+    display: block; /* Removes extra bottom spacing */
+}
+.logo h1 {
+    font-size: 26px;
 }
 
 nav{
@@ -30,11 +44,11 @@ nav ul li{
 
 a{
     text-decoration: none;
-    color: #555;
+    color: #fff;
 }
 
 p{
-    color: #555;
+    color: #fff;
 }
 
 .container{
@@ -82,7 +96,7 @@ p{
 }
 
 .header{
-    background: radial-gradient(#fff,#ffd6d6);
+    background: radial-gradient(#caa4a4,#b34141);
 }
 
 .container{
@@ -234,9 +248,12 @@ small{
     text-align: center;
 }
 
-.footer-col-2 img{
-    width: 180px;
-    margin-bottom: 20px;
+.footer-col-2 h1{
+    font-size: 1.8rem;
+    border-radius: 30px;
+    background-color: #d65555;
+    color: #fff;
+    box-shadow: #ff523b;
 }
 .footer-col-3, .footer-col-4{
     flex-basis: 12%;
